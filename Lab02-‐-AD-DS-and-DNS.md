@@ -42,4 +42,4 @@ _* in the same place that the WS name is changed, change the WS domain to "mila"
 
 # Troubleshooting
 
-The last step in the WKS-01 setup did not work as I ran into an error that mila was not found. Now I also know and realized in the lab that I at some point messed up and typed mila.delmas as my domain name and not mila.local. I am able to work around that when needed but not I think that is the cause for my issue here as I am on the last step.
+The last step in the WKS-01 setup did not work as I ran into an error that mila was not found. Now I also know and realized in the lab that I at some point messed up and typed mila.delmas as my domain name and not mila.local. I am able to work around that when needed but now I think that is the cause for my issue here as I am on the last step.
